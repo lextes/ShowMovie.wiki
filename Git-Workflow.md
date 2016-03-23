@@ -28,6 +28,8 @@ Por ejemplo, suponiendo que vamos a resolver un BUG y el numero de issue es el 2
 ```
 git checkout -b bug/24
 ```
+Para cambiarse de branch ya existente es: git checkout feature/3 (no lleva -b).
+
 Una vez que se hayan aplicado los cambios para resolver el bug, es necesario hacer un commit y luego un push. El comentario en el commit es importante porque servira para crear una referencia entre este y el issue que resuelve.
 
 Puede haber mas de un commit/push para un issue y es de hecho normal. Por ejemplo, supongamos que el bug no es algo que se puede resolver en un dia, pero queremos que los avances se muestren en el repositorio por dos motivos: primero, porque nuestro codigo estara seguro ahi; segundo, porque otros podran ver el avance que se lleva sobre la resolucion del issue.
